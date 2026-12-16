@@ -1,5 +1,5 @@
 # Разработка пользовательских интерфейсов
-<img width="278" height="292" alt="image" src="https://github.com/user-attachments/assets/0c939b06-0865-464f-8a00-82cc007d2476" />
+<img width="237" height="290" alt="image" src="https://github.com/user-attachments/assets/50df07a5-410d-4b0d-9084-9b134488cec9" />
 
 [Jitsi](https://meet.jit.si/32isr)
 [Телемост](https://telemost.yandex.ru/j/01999601923331)
